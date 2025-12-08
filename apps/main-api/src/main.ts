@@ -18,7 +18,7 @@ async function bootstrap() {
 
   app.enableCors({
     origin: 'http://localhost:5173',
-    credentials: true, // если используете куки или авторизацию
+    credentials: true,
   });
 
   const globalPrefix = 'api';
