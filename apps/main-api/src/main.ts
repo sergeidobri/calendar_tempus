@@ -15,12 +15,10 @@ async function bootstrap(): Promise<void> {
   config({ path: resolve(__dirname, '../../../envs/.main.env') });
 
   const app = await NestFactory.create(AppModule);
-
   app.enableCors({
     origin: process.env.FRONTEND_URL,
     credentials: true,
   });
-  
   const globalPrefix = 'api';
   app.setGlobalPrefix(globalPrefix);
   const port = process.env.PORT || 3000;
